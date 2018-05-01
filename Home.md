@@ -41,7 +41,23 @@ You can also play this game online right now at this website:<br />
 <a href="https://www.blogger.com/You%20can%20also%20play%20this%20game%20online%20right%20now%20at%20this%20website:%20https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Checker%20Game%20Multiplayer.html"><span style="color: red;">CLICK HERE TO PLAY NOW ( IF YOU DONT WANT TO DOWNLOAD)</span></a></div>
 <br />
 <br />
-For single player, if you want to play by yourself with robot.<br />
+<b>For single player</b>, if you want to play by yourself with robot.<br />
 Download and install this game instead:<br />
+<a href="https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.exe">https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.exe</a><br />
+<br />
+or this game:<br />
 <a href="https://drive.google.com/file/d/1HtIHgAwQEU4xMeoMqQv3WfIj93ExYpg8/view?usp=sharing">https://drive.google.com/file/d/1HtIHgAwQEU4xMeoMqQv3WfIj93ExYpg8/view?usp=sharing</a><br />
+<br />
+OR you can play online now, if you don't want to download.<br />
+Play online <a href="https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.html">HERE</a>:<br />
+<a href="https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.html">https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.html</a><br />
+<br />
+<br />
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://chinesecheckermultiplayer.azurewebsites.net/Chinese%20Cheker%20Single%20Player.html" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="754" data-original-width="786" height="306" src="https://4.bp.blogspot.com/-4evial5HSUQ/Wuj83fLnKVI/AAAAAAAAEoA/D4Sz9rCthCY48GD5d-Jt11NpuevnrwSIgCLcBGAs/s320/screenshot%2Bsingle%2Bplayer.png" width="320" /></a></div>
+<div class="separator" style="clear: both; text-align: center;">
+<br /></div>
+<br />
+<span style="font-size: x-small;">(To play you will need to have Adobe Flash Player installed, if you don't have Adobe Flash, you can download Adobe Flash from this link:&nbsp;</span><span style="background-color: white; color: #006621; font-family: &quot;roboto&quot; , &quot;arial&quot; , sans-serif; font-size: x-small; font-weight: lighter; white-space: pre;"><a href="https://get.adobe.com/flashplayer/">https://get.adobe.com/flashplayer/</a></span><span style="font-size: x-small;">)</span><br />
 <br />
